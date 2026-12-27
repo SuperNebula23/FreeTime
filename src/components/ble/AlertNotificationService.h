@@ -1,6 +1,7 @@
 #pragma once
 #include <cstdint>
 #include <array>
+#include <cstddef>
 #define min // workaround: nimble's min/max macros conflict with libstdc++
 #define max
 #include <host/ble_gap.h>
@@ -30,6 +31,7 @@ namespace Pinetime {
       void AcceptIncomingCall();
       void RejectIncomingCall();
       void MuteIncomingCall();
+      bool SendSmsReply(uint8_t notificationId, const char* text, size_t length);
 
       enum class IncomingCallResponses : uint8_t { Reject = 0x00, Answer = 0x01, Mute = 0x02 };
 
@@ -50,20 +52,24 @@ namespace Pinetime {
 
       static constexpr uint16_t ansId {0x1811};
       static constexpr uint16_t ansCharId {0x2a46};
+      static constexpr size_t maxSmsReplySize {18};
 
       static constexpr ble_uuid16_t ansUuid {.u {.type = BLE_UUID_TYPE_16}, .value = ansId};
 
       static constexpr ble_uuid16_t ansCharUuid {.u {.type = BLE_UUID_TYPE_16}, .value = ansCharId};
 
       static constexpr ble_uuid128_t notificationEventUuid {.u {.type = BLE_UUID_TYPE_128}, .value = NOTIFICATION_EVENT_SERVICE_UUID_BASE};
+      static constexpr ble_uuid128_t smsReplyUuid {.u {.type = BLE_UUID_TYPE_128},
+                       .value = {0xd0, 0x42, 0x19, 0x3a, 0x3b, 0x43, 0x23, 0x8e, 0xfe, 0x48, 0xfc, 0x78, 0x02, 0x00, 0x02, 0x00}};
 
-      struct ble_gatt_chr_def characteristicDefinition[3];
+      struct ble_gatt_chr_def characteristicDefinition[4];
       struct ble_gatt_svc_def serviceDefinition[2];
 
       Pinetime::System::SystemTask& systemTask;
       NotificationManager& notificationManager;
 
-      uint16_t eventHandle;
+      uint16_t eventHandle {0};
+      uint16_t smsReplyHandle {0};
     };
   }
 }

@@ -1,6 +1,6 @@
 # Applications
 
-InfiniTime has 13 apps on the `main` branch at the time of writing.
+FreeTime includes the following launcher apps.
 
 ## List of apps
 - Stopwatch
@@ -16,6 +16,9 @@ InfiniTime has 13 apps on the `main` branch at the time of writing.
 - Metronome
 - Maps
 - Weather
+- Flappy Bird
+- SMS
+- Calendar
 
 ### Stopwatch
 ![Stopwatch UI](/doc/gettingStarted/AppsScreenshots/stopwatch.png)
@@ -97,3 +100,16 @@ InfiniTime has 13 apps on the `main` branch at the time of writing.
 ![Weather UI](/doc/gettingStarted/AppsScreenshots/Weather.png)
 - This app shows weather info.
     - Please note that this app is not very useful without a device connected.
+
+### Flappy Bird
+- Tap the display or press the side button to flap. Tap after a collision to restart.
+- The high score persists while the firmware remains running.
+
+### SMS
+- Browse recent incoming SMS notifications and use quick replies or the built-in lowercase `h`/`i` stroke recognizer.
+- Tap the message heading to filter by the notification title; this is only an approximate thread view because notifications do not retain stable conversation IDs.
+- Outbound replies require the custom FreeTime BLE characteristic documented in [ble.md](../ble.md); stock Gadgetbridge does not support it.
+
+### Calendar
+- Swipe left or right to move by day and use the on-screen arrows to change month.
+- A single local reminder can be toggled and is stored in LittleFS. Events are not currently synced from a companion app.

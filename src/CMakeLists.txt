@@ -380,6 +380,9 @@ list(APPEND SOURCE_FILES
         displayapp/screens/Metronome.cpp
         displayapp/screens/Motion.cpp
         displayapp/screens/Weather.cpp
+        displayapp/screens/FlappyBird.cpp
+        displayapp/screens/Sms.cpp
+        displayapp/screens/Calendar.cpp
         displayapp/screens/Calculator.cpp
         displayapp/screens/FirmwareValidation.cpp
         displayapp/screens/ApplicationList.cpp
@@ -430,8 +433,10 @@ list(APPEND SOURCE_FILES
         displayapp/screens/WatchFacePineTimeStyle.cpp
         displayapp/screens/WatchFaceCasioStyleG7710.cpp
         displayapp/screens/WatchFaceNumerals.cpp
-        displayapp/screens/WatchFacePrideFlag.cpp
         displayapp/screens/WatchFaceLegend.cpp
+        displayapp/screens/WatchFaceGauge.cpp
+        displayapp/screens/WatchFaceHybrid.cpp
+        displayapp/screens/WatchFaceTelemetry.cpp
 
         ##
 

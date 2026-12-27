@@ -30,6 +30,9 @@ namespace Pinetime {
       Steps,
       Dice,
       Weather,
+      FlappyBird,
+      Sms,
+      Calendar,
       PassKey,
       QuickSettings,
       Settings,
@@ -56,8 +59,10 @@ namespace Pinetime {
       Infineat,
       CasioStyleG7710,
       Numerals,
-      PrideFlag,
       Legend,
+      Gauge,
+      Hybrid,
+      Telemetry,
     };
 
     template <Apps>

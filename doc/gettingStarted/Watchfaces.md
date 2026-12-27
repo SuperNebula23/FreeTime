@@ -1,6 +1,6 @@
 # Watchfaces
 
-InfiniTime has 9 watch faces on the `main` branch at the time of writing.
+FreeTime includes the following watch faces.
 
 ## List of apps
 - Digital
@@ -10,8 +10,10 @@ InfiniTime has 9 watch faces on the `main` branch at the time of writing.
 - Infinineat
 - Casio G7710
 - Numerals
-- Pride Flag
 - Legend
+- Gauge (time, steps, and battery bar)
+- Hybrid (digital time with analog markers)
+- Telemetry (time, battery, heart rate, and steps)
 
 ### Digital
 ![Digital face](/doc/gettingStarted/Watchfaces/Digital.png)
@@ -35,10 +37,6 @@ InfiniTime has 9 watch faces on the `main` branch at the time of writing.
 
 ### Numerals
 ![Numerals face](/doc/gettingStarted/Watchfaces/Numerals.png)
-
-### Pride Flag
-![Pride flag face](/doc/gettingStarted/Watchfaces/Pride.png)
-    - You can long-press on the display to change flags. (Gay, Lesbian, Bi, Trans, Non-binary, Aromantic, Asexual, AroAce, Pansexual)
 
 ### Legend
 ![Legend face](/doc/gettingStarted/Watchfaces/Legend.png)

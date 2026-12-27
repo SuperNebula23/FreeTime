@@ -86,6 +86,8 @@ The following custom services are implemented in InfiniTime:
 
   - Call characteristic (extension to the Alert Notification Service): `00020001-78fc-48fe-8e23-433b3a1942d0`
 
+- FreeTime SMS reply extension (not supported by upstream InfiniTime or stock Gadgetbridge): `00020002-78fc-48fe-8e23-433b3a1942d0`
+
 - Since InfiniTime 1.7:
 
   - [Motion Service](MotionService.md): `00030000-78fc-48fe-8e23-433b3a1942d0`
@@ -180,6 +182,16 @@ Here is the list of categories and commands:
 - Schedule: `7`
 - High Prioritized Alert: `8`
 - Instant Message: `9`
+
+### Outbound SMS replies (FreeTime extension)
+
+The standard ANS profile has no outbound SMS reply operation. FreeTime exposes a notify-only characteristic `00020002-78fc-48fe-8e23-433b3a1942d0` alongside its ANS extension. A compatible companion must discover and subscribe to this characteristic. Each notification value is:
+
+```
+0x01 <notification-id:u8> <reply:utf-8 bytes>
+```
+
+`0x01` is the payload version. The notification ID is the watch's current in-memory notification ID, not a phone number or stable conversation ID. The reply is 1-18 UTF-8 bytes without a terminator, which fits the default ATT notification payload. A companion extension must correlate that ID to a reply-capable conversation, send the SMS itself, and acknowledge delivery through its own UI; this firmware only reports whether NimBLE accepted the notification for transmission. Stock Gadgetbridge does not implement this extension, so the watch app will report that no compatible reply transport is available unless the companion is extended.
 - All Alerts: `0xFF`
 
 These lists and information were retrieved from the following pages in the Nordic docs:

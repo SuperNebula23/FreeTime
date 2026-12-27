@@ -15,8 +15,13 @@
 #include "displayapp/screens/WatchFacePineTimeStyle.h"
 #include "displayapp/screens/WatchFaceTerminal.h"
 #include "displayapp/screens/WatchFaceNumerals.h"
-#include "displayapp/screens/WatchFacePrideFlag.h"
 #include "displayapp/screens/WatchFaceLegend.h"
+#include "displayapp/screens/WatchFaceGauge.h"
+#include "displayapp/screens/WatchFaceHybrid.h"
+#include "displayapp/screens/WatchFaceTelemetry.h"
+#include "displayapp/screens/FlappyBird.h"
+#include "displayapp/screens/Sms.h"
+#include "displayapp/screens/Calendar.h"
 
 namespace Pinetime {
   namespace Applications {
