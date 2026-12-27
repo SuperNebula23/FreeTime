@@ -4,25 +4,27 @@
 
 <br>
 
-[![GitHub tag](https://img.shields.io/github/tag/InfiniTimeOrg/InfiniTime?include_prereleases=&sort=semver&color=blue)](https://github.com/InfiniTimeOrg/InfiniTime/releases)
-[![GitHub License](https://img.shields.io/github/license/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniLink/blob/main/LICENSE)
-[![Issues - InfiniTime](https://img.shields.io/github/issues/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniTime/issues)
-[![Pull Requests - InfiniTime](https://img.shields.io/github/issues-pr/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniTime/pulls)
-[![Downloads - InfiniTime](https://img.shields.io/github/downloads/InfiniTimeOrg/InfiniTime/total)](https://github.com/InfiniTimeOrg/InfiniTime)
-[![Stars - InfiniTime](https://img.shields.io/github/stars/InfiniTimeOrg/InfiniTime?style=social)](https://github.com/InfiniTimeOrg/InfiniTime/stargazers)
-[![Forks - InfiniTime](https://img.shields.io/github/forks/InfiniTimeOrg/InfiniTime?style=social)](https://github.com/InfiniTimeOrg/InfiniTime/network/members)
+[![GitHub tag](https://img.shields.io/github/tag/YOUR_USER/YOUR_REPO?include_prereleases=&sort=semver&color=blue)](https://github.com/YOUR_USER/YOUR_REPO/releases)
+[![GitHub License](https://img.shields.io/github/license/InfiniTimeOrg/InfiniTime)](https://github.com/InfiniTimeOrg/InfiniTime/blob/main/LICENSE)
+[![Issues](https://img.shields.io/github/issues/YOUR_USER/YOUR_REPO)](https://github.com/YOUR_USER/YOUR_REPO/issues)
+[![Pull Requests](https://img.shields.io/github/issues-pr/YOUR_USER/YOUR_REPO)](https://github.com/YOUR_USER/YOUR_REPO/pulls)
+[![Downloads](https://img.shields.io/github/downloads/YOUR_USER/YOUR_REPO/total)](https://github.com/YOUR_USER/YOUR_REPO)
+[![Stars](https://img.shields.io/github/stars/YOUR_USER/YOUR_REPO?style=social)](https://github.com/YOUR_USER/YOUR_REPO/stargazers)
+[![Forks](https://img.shields.io/github/forks/YOUR_USER/YOUR_REPO?style=social)](https://github.com/YOUR_USER/YOUR_REPO/network/members)
 
-# InfiniTime
+# FreeTime
 
-*Fast open-source firmware for the [PineTime smartwatch](https://pine64.org/devices/pinetime/) with many features, written in modern C++.*
+*Independent, AI-friendly fork of [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) — fast open-source firmware for the [PineTime smartwatch](https://pine64.org/devices/pinetime/) in modern C++.*
 
 <br>
 
 </div>
 
-## New to InfiniTime?
+> **Fork note:** This repository is not affiliated with or endorsed by `InfiniTimeOrg`. AI-assisted code, agents, and experimental changes are allowed here; see [CONTRIBUTING.md](CONTRIBUTING.md) for local contribution notes.
 
-- [Getting started with InfiniTime](doc/gettingStarted/gettingStarted-1.0.md)
+## New to FreeTime?
+
+- [Getting started](doc/gettingStarted/gettingStarted-1.0.md)
 - [Updating the software](doc/gettingStarted/updating-software.md)
 - [About the firmware and bootloader](doc/gettingStarted/about-software.md)
 - [Available apps](doc/gettingStarted/Applications.md)
@@ -42,13 +44,13 @@
 
 <br>
 
-> *InfiniTimeExplorer is only compatible with web browsers that support Web BLE. Current fully supported browsers include Chrome and Microsoft Edge.* 
+> *InfiniTimeExplorer is only compatible with web browsers that support Web BLE. Current fully supported browsers include Chrome and Microsoft Edge.*
 >
-> *We removed mentions to NRFConnect as this app is closed source and recent versions do not work anymore with InfiniTime (the last version known to work is 4.24.3). If you used NRFConnect in the past, we recommend you switch to [Gadgetbridge](https://gadgetbridge.org/).* 
+> *We removed mentions to NRFConnect as this app is closed source and recent versions do not work anymore with InfiniTime (the last version known to work is 4.24.3). If you used NRFConnect in the past, we recommend you switch to [Gadgetbridge](https://gadgetbridge.org/).*
 
 ## Development
 
-- [InfiniTime Vision](doc/InfiniTimeVision.md)
+- [Upstream Vision](doc/InfiniTimeVision.md)
 - [Rough structure of the code](doc/code/Intro.md)
 - [How to implement an application](doc/code/Apps.md)
 - [Generate the fonts and symbols](src/displayapp/fonts/README.md)
@@ -91,7 +93,7 @@
 
 ## Licenses
 
-This project is released under the GNU General Public License version 3 or, at your option, any later version.
+This project is forked from [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) and is released under the GNU General Public License version 3 or, at your option, any later version.
 
 It integrates the following projects:
 
@@ -102,10 +104,10 @@ It integrates the following projects:
 
 ## Credits
 
-I’m not working alone on this project. First, many people create pull requests for this project. Then, there is the whole #pinetime community: a lot of people all around the world who are hacking, searching, experimenting and programming the Pinetime. We exchange our ideas, experiments and code in the chat rooms and forums.
+This fork builds on the work of the [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) maintainers, contributors, and the broader `#pinetime` community.
 
-Here are some people I would like to highlight:
+Upstream highlights carried over from InfiniTime:
 
-- [Atc1441](https://github.com/atc1441/): He works on an Arduino based firmware for the Pinetime and many other smartwatches based on similar hardware. He was of great help when I was implementing support for the BMA421 motion sensor and I²C driver.
-- [Koen](https://github.com/bosmoment): He’s working on a firmware based on RiotOS. He integrated similar libs as me: NimBLE, LittleVGL,… His help was invaluable too!
-- [Lup Yuen Lee](https://github.com/lupyuen): He is everywhere: he works on a Rust firmware, builds a MCUBoot based bootloader for the Pinetime, designs a Flutter based companion app for smartphones and writes a lot of articles about the Pinetime!
+- [Atc1441](https://github.com/atc1441/): Arduino-based firmware for PineTime and related smartwatches, plus early BMA421 motion sensor and I²C driver work.
+- [Koen](https://github.com/bosmoment): RiotOS-based firmware work and NimBLE/LVGL integration experience.
+- [Lup Yuen Lee](https://github.com/lupyuen): Rust firmware, MCUBoot bootloader work, Flutter companion app work, and PineTime documentation.
